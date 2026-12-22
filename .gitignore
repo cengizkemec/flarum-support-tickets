@@ -1,3 +1,4 @@
+/vendor/
 node_modules/
 js/node_modules/
 js/package-lock.json

@@ -590,7 +590,7 @@ export default class TicketPage extends Page {
   }
 
   async deleteTicket() {
-    if (!confirm(T('delete_confirm'))) return;
+    if (!(await app.confirm({ message: T('delete_confirm'), danger: true }))) return;
 
     try {
       await this.ticket.delete();

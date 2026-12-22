@@ -285,3 +285,10 @@ cengizkemec-support:
           {content}
 
           [Open the ticket]({url})
+
+core:
+  email:
+    notification:
+      types:
+        newTicket: New support ticket
+        ticketReply: Support ticket reply

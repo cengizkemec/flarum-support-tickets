@@ -1,11 +1,11 @@
 # Support Tickets for Flarum 2
 
-[![Latest Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](https://github.com/cengizkemec/flarum-support-tickets/releases)
-[![Flarum](https://img.shields.io/badge/flarum-%5E2.0-orange.svg)](https://flarum.org)
+[![Latest Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](https://github.com/cengizkemec/flarum-support-tickets/releases)
+[![Flarum](https://img.shields.io/badge/flarum-%5E2.1-orange.svg)](https://flarum.org)
 [![PHP](https://img.shields.io/badge/php-%5E8.3-8892bf.svg)](https://www.php.net)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-A full-featured, HESK-style support ticket system for **Flarum 2.0**.
+A full-featured, HESK-style support ticket system for **Flarum 2.1**.
 Users open private tickets, staff manage them from the forum or the admin panel, tickets are
 routed to **departments**, written with **Flarum's own rich text editor**, and everything is
 permission-driven and fully translatable.
@@ -42,7 +42,7 @@ Extension ID: `cengizkemec/support-tickets`
 
 | Requirement | Version |
 |-------------|---------|
-| Flarum       | `^2.0` |
+| Flarum       | `^2.1` |
 | PHP          | `^8.3` (tested on PHP 8.4) |
 | Database     | MySQL / MariaDB (also works on SQLite and PostgreSQL) |
 

@@ -285,3 +285,10 @@ cengizkemec-support:
           {content}
 
           [Bileti aç]({url})
+
+core:
+  email:
+    notification:
+      types:
+        newTicket: Yeni destek bileti
+        ticketReply: Destek bileti yanıtı

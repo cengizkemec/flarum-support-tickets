@@ -24,6 +24,7 @@ class PwaServiceProvider extends ServiceProvider
             return new TicketNotificationBuilder(
                 $app->make(\Flarum\Locale\TranslatorInterface::class),
                 $app->make(\Flarum\Http\UrlGenerator::class),
+                $app->make(\Flarum\Settings\SettingsRepositoryInterface::class),
             );
         });
     }

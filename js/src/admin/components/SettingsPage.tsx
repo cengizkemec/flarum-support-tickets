@@ -915,11 +915,10 @@ export default class SettingsPage extends ExtensionPage {
     const id = String(field.id());
     const label = field.label();
 
-    const confirmed = confirm(
-      extractText(
-        app.translator.trans('cengizkemec-support.admin.forms.confirm_delete', { label })
-      )
-    );
+    const confirmed = await app.confirm({
+      message: app.translator.trans('cengizkemec-support.admin.forms.confirm_delete', { label }),
+      danger: true,
+    });
 
     if (!confirmed) return;
 
@@ -1222,11 +1221,10 @@ export default class SettingsPage extends ExtensionPage {
     const id = String(department.id());
     const name = department.name();
 
-    const confirmed = confirm(
-      extractText(
-        app.translator.trans('cengizkemec-support.admin.departments.confirm_delete', { name })
-      )
-    );
+    const confirmed = await app.confirm({
+      message: app.translator.trans('cengizkemec-support.admin.departments.confirm_delete', { name }),
+      danger: true,
+    });
 
     if (!confirmed) return;
 
@@ -1568,11 +1566,10 @@ export default class SettingsPage extends ExtensionPage {
     const id = String(category.id());
     const name = category.name();
 
-    const confirmed = confirm(
-      extractText(
-        app.translator.trans('cengizkemec-support.admin.categories.confirm_delete', { name })
-      )
-    );
+    const confirmed = await app.confirm({
+      message: app.translator.trans('cengizkemec-support.admin.categories.confirm_delete', { name }),
+      danger: true,
+    });
 
     if (!confirmed) return;
 

@@ -5,6 +5,7 @@ namespace Cengizkemec\SupportTickets\Pwa;
 use Cengizkemec\SupportTickets\Model\Ticket;
 use Cengizkemec\SupportTickets\Support\TicketSlug;
 use Flarum\Notification\Blueprint\BlueprintInterface;
+use Flarum\User\User;
 use FoF\PWA\NotificationBuilder;
 /**
  * FoF PWA builds the URL a push notification opens with a hard coded switch on
@@ -32,7 +33,7 @@ class TicketNotificationBuilder extends NotificationBuilder
         return parent::getUrl($blueprint);
     }
 
-    protected function getBody(BlueprintInterface $blueprint): string
+    protected function getBody(BlueprintInterface $blueprint, User $recipient): string
     {
         if ($blueprint::getSubjectModel() === Ticket::class) {
             $subject = $blueprint->getSubject();

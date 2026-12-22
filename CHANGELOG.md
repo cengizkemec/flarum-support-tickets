@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.3.0 - 2026-12-22
+
+Flarum 2.1 compatibility release.
+
+### Changed
+
+- Requires `flarum/core` `^2.1`.
+- Delete confirmations in the ticket page and admin settings use Flarum 2.1's
+  `app.confirm()` dialog instead of the browser's `confirm()`.
+- Updated the frontend build toolchain (`flarum-webpack-config` 3.1 and TypeScript 5.9).
+- Added the `core.email.notification.types.newTicket` and `ticketReply` locale keys so
+  Flarum 2.1 notification emails name the ticket notification type in their footer.
+- Updated the FoF PWA notification builder adapter for FoF PWA 2.1's new
+  `NotificationBuilder` constructor and `getBody(BlueprintInterface, User)` signature.
+
 ## 1.2.0 - 2026-11-13
 
 Adds webhook notifications, so new tickets and replies can be posted to Discord and other
